@@ -6,7 +6,7 @@ Built for small business owners and creators who sell the same digital product, 
 
 ## What it handles for you
 
-- **Etsy:** a 140-character title with the main search phrase up front, exactly 13 tags of 20 characters or fewer, and a clear "instant download, nothing ships" note
+- **Etsy:** a readable title (70–120 characters, 140 max) with the main search phrase up front, exactly 13 tags of 20 characters or fewer, and a clear "instant download, nothing ships" note
 - **Amazon KDP:** title + subtitle under 200 characters, a description in KDP-safe HTML under 4,000 characters (tags included), 7 keyword boxes, and none of the wording KDP rejects (prices, "free", reviews, links)
 - **Payhip:** a link-friendly description plus the SEO title and SEO description fields
 - **No made-up facts:** anything missing from your notes is marked `[CHECK: ...]` and listed at the end, instead of guessed
